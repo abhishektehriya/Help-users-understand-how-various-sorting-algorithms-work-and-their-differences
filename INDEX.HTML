@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efficiency in Order: Sorting Algorithm Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Efficiency in Order</h1>
+        <p>Compare Sorting Algorithms Visually</p>
+    </header>
+
+    <section class="controls">
+        <label for="algo">Algorithm:</label>
+        <select id="algo">
+            <option value="bubble">Bubble Sort</option>
+            <option value="selection">Selection Sort</option>
+            <option value="insertion">Insertion Sort</option>
+            <option value="merge">Merge Sort</option>
+            <option value="quick">Quick Sort</option>
+        </select>
+
+        <label for="size">Array Size:</label>
+        <input type="range" id="size" min="10" max="80" value="30">
+
+        <button id="generate">Generate New Array</button>
+        <button id="sort">Start Sorting</button>
+    </section>
+
+    <div class="visualizer" id="bars"></div>
+
+    <footer>
+        <p>Developed for Algorithm Visualization Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
